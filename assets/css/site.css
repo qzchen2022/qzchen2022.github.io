@@ -97,6 +97,8 @@ footer h2{margin-top:10px}
 .page>p,.page>h1,.page>h2{max-width:800px;margin-inline:auto}
 .page>p img{margin-top:24px}
 .page>h1{margin-bottom:38px}
+.page>p a[href^="https://doi.org/"]{display:block;width:fit-content;margin-top:8px;font-size:15px;font-weight:600}
+.page>p a[href^="https://doi.org/"]:after{content:" ↗"}
 .page:has(.jump)>h1{max-width:none}
 .jump{gap:28px;flex-wrap:wrap}
 .films{display:grid;grid-template-columns:1fr 1fr;gap:36px}
