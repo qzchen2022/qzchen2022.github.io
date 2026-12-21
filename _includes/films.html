@@ -1,0 +1,8 @@
+<div class="films">
+{% for movie in project.movies %}
+  <figure>
+    <video controls playsinline loop muted preload="none" poster="/assets/films/{{ movie[0] }}.webp" aria-label="{{ movie[1] }}" src="/assets/films/{{ movie[0] }}.mp4"></video>
+    <figcaption>{{ movie[1] }}</figcaption>
+  </figure>
+{% endfor %}
+</div>

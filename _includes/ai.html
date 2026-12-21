@@ -1,0 +1,45 @@
+<section class="dark ai" id="ai" aria-labelledby="agents-heading">
+  <div class="wrap block">
+    <div class="workflow">
+      <div class="label">Research engineering</div>
+      <h2 id="agents-heading">How I work with AI agents</h2>
+      <ol class="steps">
+        <li>
+          <span aria-hidden="true">01</span>
+          <strong>Define what passes</strong>
+          <p>I build a baseline, define what each deliverable must include and write an <strong>automated grader</strong>. I configure agents to update shared decision notes and run logs automatically. Teammates and new agents can reproduce any run and check the result.</p>
+        </li>
+        <li>
+          <span aria-hidden="true">02</span>
+          <strong>Delegate and cross-check</strong>
+          <p>I split coding, high-throughput calculations and analysis among subagents working in parallel. I have <strong>Codex, Claude and Gemini</strong> cross-check code and reproduce key results independently. When results disagree, I design the smallest test that can explain why.</p>
+        </li>
+        <li>
+          <span aria-hidden="true">03</span>
+          <strong>Prioritize the next test</strong>
+          <p>I trace failures back to assumptions, check them against the literature and use team feedback to rank follow-up tests. I turn confirmed fixes into regression tests. I set a <strong>stopping rule</strong> for agents to pause when further runs can no longer change our decision.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="bench">
+      <div>
+        <h3>Blind challenges</h3>
+        <p>In two blind challenges, my team predicted how molecules bind to proteins before the organizers revealed the experimental results.</p>
+      </div>
+      <a class="score" href="https://openbind.uk/news/wrapping-up-the-first-openbind-blind-challenge-the-final-zika-ns2b-ns3-leaderboard/">
+        <span class="meta">Final · Dec 2026</span>
+        <strong>OpenBind 2026 {% include arrow.html %}</strong>
+        <span class="task">How does a molecule fit?</span>
+        <div class="result"><b>6th</b><span>77.75% success<i> ·</i><br> 311 of 400 poses</span></div>
+        <p>We compared <strong>AI co-folding</strong> with template-based predictions. Fine-tuning tied the baseline, so we kept the simpler model.</p>
+      </a>
+      <a class="score" href="https://huggingface.co/spaces/openadmet/alchemistry-2027-challenge">
+        <span class="meta">Live snapshot · Dec 20, 2026</span>
+        <strong>Alchemistry 2027 {% include arrow.html %}</strong>
+        <span class="task">How tightly does it bind?</span>
+        <div class="result"><b>2nd</b><span>RBFE leaderboard<i> ·</i><br> Kendall’s τ = 0.60</span></div>
+        <p>We ranked 50 compounds by <strong>relative binding free energy</strong>. Errors in the first 24 scored predictions guided our next tests.</p>
+      </a>
+    </div>
+  </div>
+</section>

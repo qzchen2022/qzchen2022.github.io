@@ -1,4 +1,6 @@
 source "https://rubygems.org"
-gemspec
-
+gem "jekyll", "~> 4.2"
+gem "jekyll-feed", "~> 0.6"
+gem "jekyll-seo-tag", "~> 2.6"
+gem "jekyll-sitemap", "~> 1.3"
 gem "google-protobuf", "~> 4.29"

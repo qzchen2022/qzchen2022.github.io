@@ -1,0 +1,15 @@
+---
+layout: page
+title: Simulation gallery
+permalink: /simulation
+---
+{% assign projects = site.posts | sort: 'order' %}
+<nav class="jump" aria-label="Gallery sections">
+  {% for project in projects %}<a href="#{{ project.art }}">{{ project.field }} ↓</a>{% endfor %}
+</nav>
+{% for project in projects %}
+<section id="{{ project.art }}" class="block">
+  <div class="split heading"><h2>{{ project.field }}</h2><a href="{{ project.url }}" class="text-link">Read the study {% include arrow.html %}</a></div>
+  {% include films.html %}
+</section>
+{% endfor %}

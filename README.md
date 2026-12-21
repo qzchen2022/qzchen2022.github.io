@@ -1,19 +1,5 @@
-# Qizan Chen's Personal Website
+# Qizan Chen · Research portfolio
 
-This is Qizan Chen's personal website showcasing scientific computing research and projects.
+[Website](https://qzchen2022.github.io/) · Computational science, molecular simulations and machine learning.
 
-The website was designed and built with assistance from Claude AI.
-
-## Features
-
-- Modern, minimalist design inspired by Apple
-- Responsive layout for all devices
-- Project showcase with detailed descriptions
-- Dynamic navigation with scroll-based highlighting
-- Smooth animations and transitions
-
-## Built with
-
-- Jekyll
-- SCSS
-- GitHub Pages
+The site builds with Jekyll on the gh-pages branch. Use `bundle install` and `bundle exec jekyll serve` to preview it locally. The project pages live in `_posts/`. Publication details and authorship labels come from `_data/papers.yml`.

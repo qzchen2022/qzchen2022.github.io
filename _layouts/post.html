@@ -1,61 +1,33 @@
 ---
 layout: default
 ---
-
-<div class="post-content">
-  <h1>
-    {{ page.title }}
-  </h1>
-  {% if site.hide_post_date == false %}
-    {% include post-date.html %}
-  {% endif %}
-  {% if page.image %}
-    <div class="featured-image">
-      <img src="{{ site.github.url }}/assets/img/{{ page.image }}">
+<div class="wrap lead">
+  <div class="lead-copy">
+    <a href="/#research" class="text-link"><svg aria-hidden="true" class="icon back"><use href="#arrow"/></svg> All research</a>
+    <div class="label">{{ page.field }}</div>
+    <h1>{{ page.title }}</h1>
+    <div class="profile">
+      <p>{{ page.description }}</p>
+      <span class="credit">{{ page.credit }}</span>
     </div>
-  {% endif %}
-  <aside class="sidebar">
-    <nav id="toc">
-      <!-- 目录将由 JavaScript 动态生成 -->
-    </nav>
-  </aside>
-  <article>
-    {{ content }}
-  </article>
-  {% if site.hide_post_share != true %}
-    {% include post-share.html %}
-  {% endif %}
-  {% unless page.hide_related_posts %}
-    {% include related-posts.html %}
-  {% endunless %}
-  {% if site.data.settings.disqus.comments %}
-    {% include disqus.html %}
-  {% endif %}
-  <div class="back-to-home">
-    <a href="{{ site.github.url }}/">← Back to HOME</a>
   </div>
+  <figure>
+    <a href="/assets/figures/{{ page.scene | default: page.art }}.webp"><img class="{{ page.art }}" src="/assets/figures/{{ page.scene | default: page.art }}.webp" alt="{{ page.alt }}"></a>
+    <figcaption>{{ page.legend }} · Simulation snapshot</figcaption>
+  </figure>
 </div>
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const sidebar = document.querySelector('.sidebar');
-
-    if (window.innerWidth <= 768) {
-      function adjustSidebarPosition() {
-        const scrollPosition = window.scrollY;
-        const windowHeight = window.innerHeight;
-        const documentHeight = document.documentElement.scrollHeight;
-        const bottomThreshold = 100;
-
-        if (scrollPosition + windowHeight >= documentHeight - bottomThreshold) {
-          sidebar.classList.add('top-position');
-        } else {
-          sidebar.classList.remove('top-position');
-        }
-      }
-
-      window.addEventListener('scroll', adjustSidebarPosition);
-      window.addEventListener('resize', adjustSidebarPosition);
-      adjustSidebarPosition();
-    }
-  });
-</script>
+<article class="wrap narrative">{{ content }}</article>
+<section class="wrap block papers" id="archive">
+  <h2>Research archive</h2>
+  {% assign related = site.data.papers | where: "topic", page.art %}
+  {% for paper in related %}{% unless paper.kind contains "Preprint" %}{% include paper.html %}{% endunless %}{% endfor %}
+  {% for paper in related %}{% if paper.kind contains "Preprint" %}{% include paper.html %}{% endif %}{% endfor %}
+</section>
+<div class="wrap more-films" id="films">
+  <a class="text-link" href="/simulation#{{ page.art }}">More simulations {% include arrow.html %}</a>
+</div>
+<dialog id="enlarged" aria-label="Enlarged research figure">
+  <form method="dialog"><button>Close ×</button></form>
+  <div tabindex="0"><img alt=""></div>
+</dialog>
+<script src="/assets/loops.js" defer></script>

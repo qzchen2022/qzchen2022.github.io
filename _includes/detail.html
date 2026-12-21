@@ -1,0 +1,7 @@
+{% assign size = site.data.sizes[include.name] %}
+<figure class="detail">
+  <a href="/assets/figures/{{ include.name }}.{{ include.format | default: "webp" }}" aria-label="Open full-size image of {{ include.alt }}">
+    <img width="{{ size[0] }}" height="{{ size[1] }}" loading="lazy" src="/assets/figures/{{ include.name }}.{{ include.format | default: "webp" }}" alt="{{ include.alt }}">
+  </a>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

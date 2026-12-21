@@ -1,18 +1,47 @@
 <!doctype html>
-<html>
-  {% include head.html %}
-  <script src="/assets/js/toc.js"></script>
-  <script src="/assets/js/sidebar-highlight.js"></script>
-  <body>
-    <div class="container">
-      {% include header.html %}
-      <div class="content-wrapper">
-
-        <main class="content">
-          {{ content }}
-        </main>
-      </div>
-      {% include footer.html %}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fdfdfb">
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  {% feed_meta %}
+  {% seo %}
+  {% if jekyll.environment == 'production' %}{% include google-analytics.html %}{% endif %}
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="/"><i class="emblem" aria-hidden="true"></i>Qizan Chen</a>
+      <nav aria-label="Main">
+        <a href="/#research">Research</a>
+        <a href="/#ai">AI &amp; agents</a>
+        <a href="/#publications">Publications</a>
+        <a href="/about"{% if page.url == '/about' %} aria-current="page"{% endif %}>About</a>
+      </nav>
+      <a class="contact" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Contact</a>
     </div>
-  </body>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="dark" id="contact">
+    <div class="wrap">
+      <div class="split">
+        <div><span class="label">Contact</span><h2>Get in touch</h2></div>
+        <a class="mail" href="mailto:{{ site.email }}">{{ site.email }} {% include arrow.html %}</a>
+      </div>
+      <div class="split foot">
+        <span>© {{ site.time | date: '%Y' }} Qizan Chen</span>
+        <a href="{{ site.scholar | escape }}">Google Scholar {% include arrow.html %}</a>
+        <a href="{{ site.linkedin }}">LinkedIn {% include arrow.html %}</a>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

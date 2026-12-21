@@ -1,19 +1,44 @@
-# Site Build Settings
-
-# jekyll-paginate configuration
-paginate:            5
-
-# Build settings
-markdown:            kramdown
-highlighter:         rouge
-permalink:           /:title
-plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
-
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           "Qizan Chen"
-description:	       "Scientific Computing| Ready to Work/Intern"
-author:              "Qizan Chen"
-
-# RSS 2.0 can be used instead of Atom by uncommenting following two lines
-#feed:
-#  path: rss-feed.xml
+title: Qizan Chen
+author: Qizan Chen
+description: Computational scientist and postdoctoral researcher in chemical engineering at MIT. Molecular simulations, machine learning and AI agents for crystal engineering, biomolecules and soft materials.
+url: https://qzchen2022.github.io
+permalink: /:title
+plugins: [jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
+email: qz_chen@mit.edu
+scholar: 'https://scholar.google.com/citations?user=SynUQBoAAAAJ&hl=en'
+linkedin: https://www.linkedin.com/in/qizan-chen-ph-d-1a3b13182/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE.md
+  - tools
+  # 旧版同名路由及历史项目文件不进入公开构建。
+  - pages/others.md
+  - pages/sample-posts.md
+  - pages/simulation.md
+  - commit.sh
+  - millennial.gemspec
+  - assets/css/main.scss
+  - assets/css/syntax.css
+  - assets/js
+  - favicon2.ico
+  - favicon3.ico
+  - assets/img/colloid
+  - assets/img/mol
+  - assets/img/protein
+  - assets/img/Colloid_big.png
+  - assets/img/Colloid_overall.gif
+  - assets/img/FM.png
+  - assets/img/Mol_big.png
+  - assets/img/Mol_overall.gif
+  - assets/img/Protein_RNA_overall.gif
+  - assets/img/Protein_big.png
+  - assets/img/QM.png
+  - assets/img/about/food.png
+  - assets/img/about/games.png
+  - assets/img/about/map.png
+  - assets/img/about/memes.png
+  - assets/img/about/photos.png
+  - assets/img/about/sci.png
+  - assets/img/top_background.png

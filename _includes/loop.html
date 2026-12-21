@@ -1,0 +1,11 @@
+{% assign size = site.data.sizes[include.id] %}
+<figure class="loop">
+  <a href="/assets/loops/{{ include.id }}.gif" aria-label="Open GIF · {{ include.alt }}">
+    <img width="{{ size[0] }}" height="{{ size[1] }}" loading="lazy" src="/assets/loops/{{ include.id }}.webp" alt="{{ include.alt }}">
+  </a>
+  <figcaption>
+    <button type="button" hidden>Play</button>
+    <span>{{ include.caption }}</span>
+    <a class="gif" href="/assets/loops/{{ include.id }}.gif" download>GIF ↓</a>
+  </figcaption>
+</figure>

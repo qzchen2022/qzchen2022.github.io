@@ -1,0 +1,74 @@
+- title: Mechanistic Insights into Molecular Modifiers That Promote Urate Crystallization through Solute Assembly Regulation
+  journal: JACS Au
+  year: 2026
+  doi: 10.1021/jacsau.6c00140
+  first_author: true
+  topic: crystal
+- title: Short RNA chaperones promote aggregation-resistant TDP-43 conformers to mitigate neurodegeneration
+  journal: Science
+  year: 2026
+  doi: 10.1126/science.adv3301
+  topic: protein
+- title: "Defect-Mediated On–Off Growth in Tautomeric Crystallization: The Curious Case of Theophylline Monohydrate"
+  journal: JACS
+  year: 2026
+  doi: 10.1021/jacs.6c16320
+  topic: crystal
+- title: Molecular Details of RNA Interactions With FUS Condensates Altering Assembly, Dynamics, and Aggregation
+  journal: Angew. Chem. Int. Ed.
+  year: 2026
+  doi: 10.1002/anie.1070299
+  topic: protein
+- title: Design of simple interactions to assemble complex crystals from binary mixtures of colloidal particles
+  journal: Mol. Syst. Des. Eng.
+  year: 2026
+  doi: 10.1039/d5me00129c
+  topic: dna
+  kind: Research article
+- title: Effects of ligand vs. linker on phase behavior and mechanical properties of nanoparticle gels
+  journal: Soft Matter
+  year: 2025
+  doi: 10.1039/d4sm01301h
+  first_author: true
+  topic: dna
+- title: Vitamin B2 Operates by Dual Thermodynamic and Kinetic Mechanisms to Selectively Tailor Urate Crystallization
+  journal: JACS
+  year: 2025
+  doi: 10.1021/jacs.4c14629
+  topic: crystal
+- title: Regulating phase behavior of nanoparticle assemblies through engineering of DNA-mediated isotropic interactions
+  journal: PNAS
+  year: 2023
+  doi: 10.1073/pnas.2302037120
+  topic: dna
+- title: Dynamic Interchanges between Isomers and Charged States of a Polyprotic, Tautomeric Molecule Impact the Growth of Biogenic Urate Crystals
+  journal: J. Phys. Chem. C
+  year: 2025
+  doi: 10.1021/acs.jpcc.5c05418
+  topic: crystal
+  kind: Research article
+- title: The emerging synergy of experimental and computational approaches for therapeutic modulation of biomolecular condensates
+  journal: SLAS Discovery
+  year: 2026
+  doi: 10.1016/j.slasd.2026.100309
+  topic: protein
+  kind: Review
+- title: Atomistic Simulations of Biomolecular Condensates
+  journal: ChemRxiv
+  co_first_author: true
+  year: 2026
+  doi: 10.26434/chemrxiv.15001559/v1
+  topic: protein
+  kind: Preprint
+- title: Learning molecular determinants of selective small-molecule partitioning across biomolecular condensates
+  journal: JCIM
+  year: 2026
+  doi: 10.64898/2026.05.23.727301
+  topic: protein
+  kind: Accepted · bioRxiv link
+- title: The Structural Basis for RNA Binding and Recognition of the Disordered Prion-Like Domain of TDP-43
+  journal: bioRxiv
+  year: 2025
+  doi: 10.64898/2025.12.22.695782
+  topic: protein
+  kind: Preprint

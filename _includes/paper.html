@@ -1,0 +1,6 @@
+<a class="paper" href="{% if paper.url %}{{ paper.url }}{% else %}https://doi.org/{{ paper.doi }}{% endif %}">
+  <span class="year">{{ paper.year }}</span>
+  <strong>{{ paper.title }}</strong>
+  <span class="journal">{{ paper.journal }}{% if paper.kind %}<small>{{ paper.kind }}</small>{% endif %}<small>{% if paper.co_first_author == true %}Co-first author{% elsif paper.first_author == true %}First author{% else %}Co-author{% endif %}</small></span>
+  {% include arrow.html %}
+</a>
