@@ -11,11 +11,13 @@ I grew up in Hunan, China, studied in Beijing and Ohio, and earned my Ph.D. in C
 
 ## Before my Ph.D.
 
-Before I studied defects in growing crystals, I worked on two other kinds of surface imperfections, from microscopic bumps on a conductor to missing oxygen atoms in a catalyst.
+As an undergraduate, I worked on **electrocatalysis** for lithium–oxygen batteries. I synthesized lanthanum ferrite nanosheets with oxygen vacancies and used **X-ray diffraction (XRD)** and **Raman spectroscopy** to characterize their structure.
 
-I used **finite element modeling (FEM)** in COMSOL to study how particles stick to rough conductors. We found that roughness weakens van der Waals attraction much more than it weakens electrostatic attraction. That can make electrostatics the dominant force holding a particle in place. [Physical Review E, 2021](https://doi.org/10.1103/PhysRevE.103.042906)
+In **electrochemical tests**, I measured how well the nanosheets catalyzed oxygen reduction and oxygen evolution. Both reactions were faster than on bulk lanthanum ferrite. My **density functional theory (DFT)** calculations showed that oxygen binds preferentially at vacancy sites. [Journal of Catalysis, 2020 · Co-first author](https://doi.org/10.1016/j.jcat.2020.02.024)
 
-In **electrocatalysis**, I used density functional theory to study oxygen adsorption on lanthanum ferrite nanosheets. The calculations showed that oxygen binds preferentially near vacancies. That helped explain why introducing vacancies improved the catalyst’s performance in lithium–oxygen batteries. [Journal of Catalysis, 2020](https://doi.org/10.1016/j.jcat.2020.02.024)
+In a second study, we paired oxygen-deficient lanthanum ferrite with nitrogen-doped reduced graphene oxide to improve oxygen reduction in alkaline solutions. [ACS Applied Energy Materials, 2021](https://doi.org/10.1021/acsaem.1c00404)
+
+I later used **finite element modeling (FEM)** in COMSOL to study how particles stick to rough conductors. We found that roughness weakens van der Waals attraction much more than it weakens electrostatic attraction. That can make electrostatics the dominant force holding a particle in place. [Physical Review E, 2021](https://doi.org/10.1103/PhysRevE.103.042906)
 
 ## Scientific visualization
 
