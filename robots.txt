@@ -1,0 +1,11 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: OAI-SearchBot
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: *
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

@@ -42,3 +42,10 @@ exclude:
   - assets/img/about/photos.png
   - assets/img/about/sci.png
   - assets/img/top_background.png
+
+# 验证文件保持原文，可直接访问，但不作为内容页提交。
+defaults:
+  - scope:
+      path: googlecce94069d50ee6bb.html
+    values:
+      sitemap: false
