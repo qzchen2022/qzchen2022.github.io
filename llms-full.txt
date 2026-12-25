@@ -8,15 +8,37 @@ sitemap: false
 
 {{ site.data.search["/about"].description }}
 
-## Current research at MIT
+## Research experience relevant to industry roles
 
-Using salicylic acid as a model, I combine simulations of surface binding, lattice calculations and machine-learned molecular fingerprints to predict which impurities stay inside pharmaceutical crystals.
+### Computational Chemist — drug discovery
 
-## Scientific computing and AI agents
+In blind protein–ligand binding challenges, my team compared AI co-folding with template-based pose prediction. We also ranked 50 compounds by relative binding free energy (RBFE) and used errors in the first 24 scored predictions to choose follow-up tests.
 
-I define a baseline, deliverables and an automated grader. Agents keep shared decision notes and run logs. I distribute calculations and analysis across agents, cross-check results, compare failures with the literature and turn fixes into regression tests. In blind challenges, my team has evaluated protein–ligand poses and ranked compounds by relative binding free energy.
+[Binding predictions and blind benchmarks]({{ '/#ai' | absolute_url }})
 
-Source: {{ '/#ai' | absolute_url }}
+### Computational Biophysicist — protein and RNA modeling
+
+I used atomistic molecular dynamics to trace how RNA binding affects a distant helix in TDP-43. I also study liquid–liquid phase separation (LLPS) with coarse-grained models and use Chemprop graph neural networks to predict which small molecules enter condensates.
+
+[Protein–RNA assembly and molecular regulation]({{ '/LLPS' | absolute_url }})
+
+### Solid-State Scientist — pharmaceutical process development
+
+At MIT, I use salicylic acid as a model to study impurity retention in pharmaceutical crystals. I combine surface binding simulations, periodic density functional theory (DFT) and machine-learned molecular fingerprints to investigate which impurities remain in the solid.
+
+[Crystal growth and impurity incorporation]({{ '/molecular_cyrstal#inside-the-solid' | absolute_url }})
+
+### Computational Materials Scientist — soft matter
+
+I use coarse-grained simulations to study how DNA-coated nanoparticles assemble. For inverse materials design, we adjust interaction parameters using radial distribution functions. In nanoparticle gels, I compared how different ways of linking particles affect the strain at failure.
+
+[Colloidal self-assembly and gel mechanics]({{ '/Colloidal' | absolute_url }})
+
+### Research Engineer — AI for science
+
+I automate scientific workflows with Codex, Claude and Gemini. I define a baseline and an automated grader, then configure agents to record decisions and run logs. I distribute high-throughput calculations and analysis across AI agents, cross-check results against independent runs and the literature, and turn confirmed errors into regression tests.
+
+[Scientific workflow automation and validation]({{ '/#agents-heading' | absolute_url }})
 {% assign projects = site.posts | sort: "order" -%}
 {% for project in projects %}
 ## {{ project.title }}

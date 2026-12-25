@@ -17,8 +17,10 @@
     "Scientific computing", "Computational biophysics", "Computational chemistry",
     "Computational materials science", "Molecular dynamics", "Protein–RNA interactions",
     "Liquid–liquid phase separation", "Biomolecular condensates", "Coarse-grained modeling",
-    "Binding free energy calculations", "Molecular crystallization", "Soft matter",
-    "Machine learning", "AI for science"
+    "Computational drug discovery", "Protein–ligand binding", "Relative binding free energy (RBFE)",
+    "Pharmaceutical crystallization", "Solid-state modeling", "Density functional theory (DFT)",
+    "Soft matter", "Inverse materials design", "Machine learning", "Graph neural networks",
+    "AI for science", "Scientific workflow automation"
   ],
   "sameAs": [
     "https://orcid.org/0009-0002-0058-1952",

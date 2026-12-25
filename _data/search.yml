@@ -1,18 +1,18 @@
 # 搜索摘要独立于首页卡片和正文，键名保留已公开的网址。
 /:
   title: Qizan Chen, PhD | Computational Scientist at MIT
-  description: Qizan Chen is a postdoctoral researcher at MIT using molecular dynamics, machine learning and scientific computing to study crystals, proteins and soft matter.
+  description: Qizan Chen is an MIT postdoctoral researcher applying computational chemistry, molecular dynamics and machine learning to drug discovery and materials modeling.
   type: WebSite
   alt: TDP-43 protein domains bound to a short RNA strand
 /LLPS:
-  title: Protein–RNA Interactions and Phase Separation | Qizan Chen
-  description: Computational biophysics of TDP-43 and FUS. Atomistic and coarse-grained simulations probe how RNA affects protein structure and liquid–liquid phase separation (LLPS).
+  title: Computational Biophysics of Protein–RNA Condensates | Qizan Chen
+  description: Atomistic and coarse-grained simulations probe RNA binding and phase separation in TDP-43 and FUS. Chemprop predicts small-molecule partitioning into condensates.
 /molecular_cyrstal:
-  title: Molecular Crystal Growth and Impurities | Qizan Chen
-  description: Qizan Chen studies how molecules change crystal growth and which impurities stay in the lattice using periodic DFT and ab initio molecular dynamics (AIMD).
+  title: Pharmaceutical Crystallization and Solid-State Modeling | Qizan Chen
+  description: Qizan Chen uses molecular dynamics, periodic DFT and machine-learned potentials to study crystal growth and impurity retention in pharmaceutical solids.
 /Colloidal:
-  title: DNA-Mediated Colloidal Self-Assembly | Qizan Chen
-  description: Soft matter simulations connect DNA sequence and temperature to nanoparticle interactions, superlattice design and the mechanical response of colloidal gels.
+  title: Soft Matter Modeling and Colloidal Self-Assembly | Qizan Chen
+  description: Coarse-grained molecular dynamics and inverse design link DNA-mediated interactions to nanoparticle superlattices, gel mechanics and failure under strain.
 /simulation:
   title: Molecular Simulation and Scientific Visualization | Qizan Chen
   description: Watch molecular dynamics trajectories of crystal growth, protein–RNA condensates and DNA-coated nanoparticles, from coarse-grained models to atomic detail.
@@ -26,12 +26,12 @@
   image: /assets/img/about/map.webp
   alt: Places where Qizan Chen lived and studied before moving to Massachusetts
 /contact:
-  title: Contact Qizan Chen | Research Collaborations at MIT
-  description: Contact Qizan Chen about research collaborations and professional opportunities in computational chemistry, biophysics and materials modeling.
+  title: Contact Qizan Chen | Computational Science and Research Engineering
+  description: Contact Qizan Chen at MIT about research roles and collaborations in computational drug discovery, materials modeling and scientific workflows with AI agents.
   type: ContactPage
 /sample-posts:
   title: Research Archive | Qizan Chen
-  description: Explore Qizan Chen’s three research projects on molecular crystallization, protein–RNA assembly and DNA-functionalized nanoparticles.
+  description: Research in computational chemistry, biophysics and materials modeling, from pharmaceutical crystal growth to protein phase separation and soft matter.
   type: CollectionPage
 /other:
   title: Quantum Chemistry and Finite Element Modeling | Qizan Chen
