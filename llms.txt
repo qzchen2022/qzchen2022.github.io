@@ -1,0 +1,17 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.author }}, PhD
+
+> {{ site.data.search["/"].description }}
+
+## Research and background
+{% for entry in site.data.search %}
+- [{{ entry[1].title | split: " | " | first }}]({{ entry[0] | absolute_url }}) — {{ entry[1].description }}{% endfor %}
+
+## Further reading
+
+- [Research in full]({{ '/llms-full.txt' | absolute_url }})
+- [Researcher profile in JSON-LD]({{ '/profile.json' | absolute_url }})
+- [Google Scholar]({{ site.scholar }})

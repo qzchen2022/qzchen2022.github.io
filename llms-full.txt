@@ -1,0 +1,48 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.author }}, PhD
+
+{{ site.data.search["/"].description }}
+
+{{ site.data.search["/about"].description }}
+
+## Current research at MIT
+
+Using salicylic acid as a model, I combine simulations of surface binding, lattice calculations and machine-learned molecular fingerprints to predict which impurities stay inside pharmaceutical crystals.
+
+## Scientific computing and AI agents
+
+I define a baseline, deliverables and an automated grader. Agents keep shared decision notes and run logs. I distribute calculations and analysis across agents, cross-check results, compare failures with the literature and turn fixes into regression tests. In blind challenges, my team has evaluated protein–ligand poses and ranked compounds by relative binding free energy.
+
+Source: {{ '/#ai' | absolute_url }}
+{% assign projects = site.posts | sort: "order" -%}
+{% for project in projects %}
+## {{ project.title }}
+
+{{ project.url | absolute_url }}
+
+{{ project.description }}
+
+{% comment %}从项目正文提取段落，避免复制一份会过时的研究说明。{% endcomment -%}
+{% assign paragraphs = project.content | split: '<p>' -%}
+{% for paragraph in paragraphs offset:1 -%}
+{{ paragraph | split: '</p>' | first | strip_html | replace: '&amp;', '&' | normalize_whitespace }}
+
+{% endfor -%}
+### Research archive
+{% assign papers = site.data.papers | where: 'topic', project.art -%}
+{% for paper in papers %}
+- {{ paper.title }}. {{ paper.journal }}, {{ paper.year }}{% if paper.kind %} ({{ paper.kind }}){% endif %}. https://doi.org/{{ paper.doi }}{% endfor %}
+
+### Simulations
+{% for movie in project.movies %}
+- [{{ movie[1] }}]({{ '/assets/films/' | absolute_url }}{{ movie[0] }}.mp4){% endfor %}
+{% endfor %}
+## Profile
+
+- [Education and earlier research]({{ '/about' | absolute_url }})
+- [Google Scholar]({{ site.scholar }})
+- [LinkedIn]({{ site.linkedin }})
+- [Contact]({{ '/contact' | absolute_url }})

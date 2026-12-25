@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ '/#person' | absolute_url }}",
+  "name": {{ site.author | jsonify }},
+  "honorificSuffix": "PhD",
+  "url": "{{ '/' | absolute_url }}",
+  "jobTitle": "Postdoctoral Researcher",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Massachusetts Institute of Technology",
+    "alternateName": "MIT",
+    "url": "https://www.mit.edu/"
+  },
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Texas A&M University"},
+  "knowsAbout": [
+    "Scientific computing", "Computational biophysics", "Computational chemistry",
+    "Computational materials science", "Molecular dynamics", "Protein–RNA interactions",
+    "Liquid–liquid phase separation", "Biomolecular condensates", "Coarse-grained modeling",
+    "Binding free energy calculations", "Molecular crystallization", "Soft matter",
+    "Machine learning", "AI for science"
+  ],
+  "sameAs": [
+    "https://orcid.org/0009-0002-0058-1952",
+    {{ site.scholar | jsonify }},
+    {{ site.linkedin | jsonify }},
+    "https://github.com/qzchen2022"
+  ]
+}

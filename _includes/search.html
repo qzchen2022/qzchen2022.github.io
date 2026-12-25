@@ -1,0 +1,69 @@
+{% assign path = page.url | replace: '/index.html', '/' -%}
+{% assign meta = site.data.search[path] -%}
+{% assign canonical = path | absolute_url -%}
+{% assign title = meta.title | default: page.title -%}
+{% assign summary = meta.description | default: page.description | default: site.description -%}
+{% assign preview = page.image | default: meta.image -%}
+<title>{{ title | escape }}</title>
+<meta name="author" content="{{ site.author | escape }}">
+<meta name="description" content="{{ summary | escape }}">
+{% if path == '/404.html' -%}
+<meta name="robots" content="noindex">
+{% else -%}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ summary | escape }}">
+<meta name="twitter:card" content="{% if preview %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:title" content="{{ title | escape }}">
+<meta name="twitter:description" content="{{ summary | escape }}">
+{% if preview -%}
+<meta property="og:image" content="{{ preview | absolute_url }}">
+<meta property="og:image:alt" content="{{ page.alt | default: meta.alt | escape }}">
+<meta name="twitter:image" content="{{ preview | absolute_url }}">
+<meta name="twitter:image:alt" content="{{ page.alt | default: meta.alt | escape }}">
+{% endif -%}
+{% comment %}论文范围与首页精选和项目档案保持一致，预印本不标成期刊版本。{% endcomment -%}
+{% assign papers = nil -%}
+{% if path == '/' -%}
+  {% assign papers = site.data.papers | where_exp: 'paper', 'paper.kind == nil' -%}
+{% elsif page.art -%}
+  {% assign papers = site.data.papers | where: 'topic', page.art -%}
+{% endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ meta.type | default: 'WebPage' | jsonify }},
+  "@id": "{{ canonical }}#page",
+  "url": "{{ canonical }}",
+  "name": {% if path == '/' %}{{ site.title | jsonify }}{% else %}{{ title | jsonify }}{% endif %},
+  "headline": {{ title | jsonify }},
+  "description": {{ summary | jsonify }},
+  "inLanguage": "en",
+  {% if preview %}"image": "{{ preview | absolute_url }}",{% endif %}
+  {% if path != '/' %}"isPartOf": {"@id": "{{ '/#page' | absolute_url }}", "@type": "WebSite", "name": {{ site.title | jsonify }}},{% endif %}
+  {% if meta.type == 'ProfilePage' %}"mainEntity"{% else %}"author"{% endif %}: {% include person.json %}
+  {% if papers %},
+  "citation": [
+    {% for paper in papers %}
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/{{ paper.doi }}",
+      "url": "https://doi.org/{{ paper.doi }}",
+      "name": {{ paper.title | jsonify }},
+      "author": {"@id": "{{ '/#person' | absolute_url }}"},
+      {% if paper.kind contains 'Preprint' or paper.kind contains 'bioRxiv' %}
+      "creativeWorkStatus": "Preprint",
+      {% else %}
+      "isPartOf": {"@type": "Periodical", "name": {{ paper.journal | jsonify }}},
+      {% endif %}
+      "datePublished": "{{ paper.year }}"
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]{% endif %}
+}
+</script>
+{% endif -%}

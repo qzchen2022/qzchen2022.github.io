@@ -1,0 +1,38 @@
+# 搜索摘要独立于首页卡片和正文，键名保留已公开的网址。
+/:
+  title: Qizan Chen, PhD | Computational Scientist at MIT
+  description: Qizan Chen is a postdoctoral researcher at MIT using molecular dynamics, machine learning and scientific computing to study crystals, proteins and soft matter.
+  type: WebSite
+  alt: TDP-43 protein domains bound to a short RNA strand
+/LLPS:
+  title: Protein–RNA Interactions and Phase Separation | Qizan Chen
+  description: Computational biophysics of TDP-43 and FUS. Atomistic and coarse-grained simulations probe how RNA affects protein structure and liquid–liquid phase separation (LLPS).
+/molecular_cyrstal:
+  title: Molecular Crystal Growth and Impurities | Qizan Chen
+  description: Qizan Chen studies how molecules change crystal growth and which impurities stay in the lattice using periodic DFT and ab initio molecular dynamics (AIMD).
+/Colloidal:
+  title: DNA-Mediated Colloidal Self-Assembly | Qizan Chen
+  description: Soft matter simulations connect DNA sequence and temperature to nanoparticle interactions, superlattice design and the mechanical response of colloidal gels.
+/simulation:
+  title: Molecular Simulation and Scientific Visualization | Qizan Chen
+  description: Watch molecular dynamics trajectories of crystal growth, protein–RNA condensates and DNA-coated nanoparticles, from coarse-grained models to atomic detail.
+  type: CollectionPage
+  image: /assets/figures/step.webp
+  alt: A theophylline molecule at a crystal step
+/about:
+  title: About Qizan Chen, PhD | MIT Chemical Engineering
+  description: Qizan Chen’s research spans catalyst synthesis, finite element modeling, a PhD in chemical engineering at Texas A&M University and postdoctoral research at MIT.
+  type: ProfilePage
+  image: /assets/img/about/map.webp
+  alt: Places where Qizan Chen lived and studied before moving to Massachusetts
+/contact:
+  title: Contact Qizan Chen | Research Collaborations at MIT
+  description: Contact Qizan Chen about research collaborations and professional opportunities in computational chemistry, biophysics and materials modeling.
+  type: ContactPage
+/sample-posts:
+  title: Research Archive | Qizan Chen
+  description: Explore Qizan Chen’s three research projects on molecular crystallization, protein–RNA assembly and DNA-functionalized nanoparticles.
+  type: CollectionPage
+/other:
+  title: Quantum Chemistry and Finite Element Modeling | Qizan Chen
+  description: Two studies on oxygen adsorption in perovskite catalysts and particle adhesion to rough conductors, using quantum chemistry and COMSOL finite element modeling.
