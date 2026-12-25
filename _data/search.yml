@@ -1,7 +1,7 @@
 # 搜索摘要独立于首页卡片和正文，键名保留已公开的网址。
 /:
   title: Qizan Chen, PhD | Computational Scientist at MIT
-  description: Qizan Chen is an MIT postdoctoral researcher applying computational chemistry, molecular dynamics and machine learning to drug discovery and materials modeling.
+  description: Qizan Chen, PhD, is an MIT postdoctoral researcher actively seeking jobs in computational chemistry, biophysics, pharmaceutical R&D, materials modeling and AI for science.
   type: WebSite
   alt: TDP-43 protein domains bound to a short RNA strand
 /LLPS:
@@ -26,12 +26,12 @@
   image: /assets/img/about/map.webp
   alt: Places where Qizan Chen lived and studied before moving to Massachusetts
 /contact:
-  title: Contact Qizan Chen | Computational Science and Research Engineering
-  description: Contact Qizan Chen at MIT about research roles and collaborations in computational drug discovery, materials modeling and scientific workflows with AI agents.
+  title: Qizan Chen, PhD | Open to Work in Computational Science
+  description: Qizan Chen is looking for a new role in computational science or research engineering. Get in touch about job opportunities in drug discovery, materials or AI.
   type: ContactPage
 /sample-posts:
   title: Research Archive | Qizan Chen
-  description: Research in computational chemistry, biophysics and materials modeling, from pharmaceutical crystal growth to protein phase separation and soft matter.
+  description: Qizan Chen uses molecular dynamics and machine learning to study pharmaceutical crystal growth, protein phase separation and soft matter.
   type: CollectionPage
 /other:
   title: Quantum Chemistry and Finite Element Modeling | Qizan Chen

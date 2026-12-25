@@ -6,6 +6,7 @@
   "honorificSuffix": "PhD",
   "url": "{{ '/' | absolute_url }}",
   "jobTitle": "Postdoctoral Researcher",
+  "description": {{ site.data.search["/"].description | jsonify }},
   "worksFor": {
     "@type": "CollegeOrUniversity",
     "name": "Massachusetts Institute of Technology",

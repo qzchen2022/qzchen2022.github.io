@@ -8,7 +8,9 @@ sitemap: false
 
 {{ site.data.search["/about"].description }}
 
-## Research experience relevant to industry roles
+## Open to work
+
+I am actively looking for my next role. I welcome inquiries from recruiters and hiring teams about the five areas below. [Contact me]({{ '/contact' | absolute_url }})
 
 ### Computational Chemist — drug discovery
 
