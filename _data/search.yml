@@ -1,18 +1,18 @@
 # 搜索摘要独立于首页卡片和正文，键名保留已公开的网址。
 /:
   title: Qizan Chen, PhD | Computational Scientist at MIT
-  description: Qizan Chen, PhD, is an MIT postdoctoral researcher actively seeking jobs in computational chemistry, biophysics, pharmaceutical R&D, materials modeling and AI for science.
+  description: Qizan Chen, PhD, is an MIT postdoc actively seeking jobs in computational chemistry, biophysics, pharmaceutical R&D, materials modeling and AI for science.
   type: WebSite
   alt: TDP-43 protein domains bound to a short RNA strand
 /LLPS:
   title: Computational Biophysics of Protein–RNA Condensates | Qizan Chen
-  description: Atomistic and coarse-grained simulations probe RNA binding and phase separation in TDP-43 and FUS. Chemprop predicts small-molecule partitioning into condensates.
+  description: Protein molecular dynamics and coarse-grained simulations probe RNA binding, disordered regions and phase separation in TDP-43 and FUS.
 /molecular_cyrstal:
   title: Pharmaceutical Crystallization and Solid-State Modeling | Qizan Chen
-  description: Qizan Chen uses molecular dynamics, periodic DFT and machine-learned potentials to study crystal growth and impurity retention in pharmaceutical solids.
+  description: Qizan Chen uses molecular dynamics and periodic DFT to study crystal interfaces, growth modifiers and impurity retention in pharmaceutical solids.
 /Colloidal:
   title: Soft Matter Modeling and Colloidal Self-Assembly | Qizan Chen
-  description: Coarse-grained molecular dynamics and inverse design link DNA-mediated interactions to nanoparticle superlattices, gel mechanics and failure under strain.
+  description: Molecular dynamics and inverse design in soft matter link DNA-mediated interactions to nanoparticle superlattices and gel mechanics.
 /simulation:
   title: Molecular Simulation and Scientific Visualization | Qizan Chen
   description: Watch molecular dynamics trajectories of crystal growth, protein–RNA condensates and DNA-coated nanoparticles, from coarse-grained models to atomic detail.
@@ -21,13 +21,13 @@
   alt: A theophylline molecule at a crystal step
 /about:
   title: About Qizan Chen, PhD | MIT Chemical Engineering
-  description: Qizan Chen’s research spans catalyst synthesis, finite element modeling, a PhD in chemical engineering at Texas A&M University and postdoctoral research at MIT.
+  description: Qizan Chen is an MIT postdoctoral researcher with a PhD in chemical engineering from Texas A&M. His work spans crystal growth, electrocatalysis and FEM.
   type: ProfilePage
   image: /assets/img/about/map.webp
   alt: Places where Qizan Chen lived and studied before moving to Massachusetts
 /contact:
   title: Qizan Chen, PhD | Open to Work in Computational Science
-  description: Qizan Chen is looking for a new role in computational science or research engineering. Get in touch about job opportunities in drug discovery, materials or AI.
+  description: Qizan Chen is open to work in computational science and research engineering. Get in touch about roles in drug discovery, materials modeling or AI.
   type: ContactPage
 /sample-posts:
   title: Research Archive | Qizan Chen
@@ -35,4 +35,4 @@
   type: CollectionPage
 /other:
   title: Quantum Chemistry and Finite Element Modeling | Qizan Chen
-  description: Two studies on oxygen adsorption in perovskite catalysts and particle adhesion to rough conductors, using quantum chemistry and COMSOL finite element modeling.
+  description: Two studies on oxygen adsorption in perovskite catalysts and particle adhesion to rough conductors using quantum chemistry and COMSOL finite element modeling.
